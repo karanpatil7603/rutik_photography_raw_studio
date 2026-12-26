@@ -6,7 +6,8 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-     base: process.env.VITE_BASE_URL || '/',
+     // Relative paths: works on GitHub Pages under any repo name
+     base: './',
     plugins: [
       react(),
       tailwindcss(),
