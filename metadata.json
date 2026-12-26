@@ -1,0 +1,8 @@
+{
+  "name": "RUTIK Photography",
+  "description": "Luxury wedding, portrait, and cinema photography studio by RUTIK Photography (9930161034) featuring curated event packages, animated camera showcases, and custom multi-event quotation templates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
