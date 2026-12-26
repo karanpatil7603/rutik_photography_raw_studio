@@ -18,7 +18,7 @@ import {
   getWhatsAppShareUrl,
 } from '../utils/studioStorage';
 import { useScrollReveal } from '../hooks/useScrollReveal';
-
+import { getImageUrl } from '@/src/utils/imageHelper';
 interface PortraitCategoryShowcaseProps {
   categories: EventCategory[];
   packages: PackageTemplate[];
@@ -299,7 +299,7 @@ export const PortraitCategoryShowcase: React.FC<PortraitCategoryShowcaseProps> =
                   className="relative block w-full aspect-[4/5] md:aspect-[3/4] overflow-hidden bg-[#EAE0D0] cursor-pointer"
                 >
                   <img
-                    src={card.image}
+                    src={getImageUrl(card.image)}
                     alt={`${card.title} — ${STUDIO_INFO.name}`}
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
@@ -454,7 +454,7 @@ export const PortraitCategoryShowcase: React.FC<PortraitCategoryShowcaseProps> =
                     aria-label={`View ${currentCategory.name} portrait`}
                   >
                     <img
-                      src={currentCategory.portraitImage}
+                      src={getImageUrl(currentCategory.portraitImage)}
                       alt={`${currentCategory.name} portrait — ${STUDIO_INFO.name}`}
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover"
@@ -544,7 +544,7 @@ export const PortraitCategoryShowcase: React.FC<PortraitCategoryShowcaseProps> =
                     className="relative aspect-[3/4] w-full overflow-hidden bg-[#EAE0D0] group cursor-pointer"
                   >
                     <img
-                      src={currentCategory.portraitImage}
+                      src={getImageUrl(currentCategory.portraitImage)}
                       alt={`${currentCategory.name} portrait — ${STUDIO_INFO.name}`}
                       referrerPolicy="no-referrer"
                       className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
@@ -622,7 +622,7 @@ export const PortraitCategoryShowcase: React.FC<PortraitCategoryShowcaseProps> =
             <div className="grid grid-cols-1 md:grid-cols-12">
               <div className="md:col-span-8 bg-[#1F1A17] max-h-[75vh] flex items-center justify-center">
                 <img
-                  src={lightboxItem.image}
+                  src={getImageUrl(lightboxItem.image)}
                   alt={lightboxItem.title}
                   referrerPolicy="no-referrer"
                   className="w-full h-full max-h-[75vh] object-contain"

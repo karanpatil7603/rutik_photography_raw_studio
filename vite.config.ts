@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/rutik_photography_raw_studio/',
+     base: process.env.VITE_BASE_URL || '/',
     plugins: [
       react(),
       tailwindcss(),

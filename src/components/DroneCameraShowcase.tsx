@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Camera, Compass, Film, Aperture } from 'lucide-react';
 import { useScrollProgress, useScrollReveal } from '../hooks/useScrollReveal';
 import { STUDIO_INFO } from '../data/seedData';
+import { getImageUrl } from '@/src/utils/imageHelper';
 
 interface CameraAnglePreset {
   id: string;
@@ -99,8 +100,9 @@ export const DroneCameraShowcase: React.FC = () => {
             }`}
           >
             <div className="relative h-full min-h-[380px] sm:min-h-[460px] rounded-2xl overflow-hidden bg-[#1F1A17] border border-[#D8CBB8]">
+              
               <img
-                src={selectedAngle.image}
+                src={getImageUrl(selectedAngle.image)}
                 alt={selectedAngle.angleTitle}
                 referrerPolicy="no-referrer"
                 style={{

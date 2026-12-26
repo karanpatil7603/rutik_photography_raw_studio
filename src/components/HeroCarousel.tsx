@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { ChevronLeft, ChevronRight, ArrowRight, Phone } from 'lucide-react';
 import { HERO_SLIDES, STUDIO_INFO } from '../data/seedData';
-
+import { getImageUrl } from '@/src/utils/imageHelper';
 interface HeroCarouselProps {
   onExplorePackages: (categoryId?: string) => void;
   onOpenBuilder: () => void;
@@ -167,7 +167,7 @@ export const HeroCarousel: React.FC<HeroCarouselProps> = ({
                   }`}
                 >
                   <img
-                    src={slide.image}
+                    src={getImageUrl(slide.image)}
                     alt={`${slide.title} — ${STUDIO_INFO.name}`}
                     referrerPolicy="no-referrer"
                     className="w-full h-full object-cover"

@@ -20,7 +20,7 @@ import {
 } from '../types/studio';
 import { STUDIO_INFO } from '../data/seedData';
 import { formatINR } from '../utils/studioStorage';
-
+import { getImageUrl } from '@/src/utils/imageHelper';
 interface StudioAdminPanelProps {
   categories: EventCategory[];
   packages: PackageTemplate[];
@@ -776,7 +776,7 @@ export const StudioAdminPanel: React.FC<StudioAdminPanelProps> = ({
                   }`}
                 >
                   <img
-                    src={cat.portraitImage}
+                    src={getImageUrl(cat.portraitImage)}
                     alt={cat.name}
                     referrerPolicy="no-referrer"
                     className="w-16 h-20 rounded-xl object-cover shrink-0 bg-[#EAE0D0]"
